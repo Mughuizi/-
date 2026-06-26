@@ -1,0 +1,3 @@
+backend.py为phthon文件
+其余为QT为文件。
+配置完文件后，使用需要首先运行python文件再打开QT运行。
